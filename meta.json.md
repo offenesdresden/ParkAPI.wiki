@@ -19,10 +19,16 @@
           "description":"List of cities available on the server",  
           "type":"dict",  
           "properties":{  
-            "<city_id>":{  
-              "description":"Key is the id of the city, value is the name",  
-              "type":"string"  
+            "key":{
+              "description":"Id of the city.",
+              "type":"string"
+            },
+            "value":{
+              "description":"Name of the city.",
+              "type":"string"
+            }  
           }  
         }  
-      }  
+      },
+      "required":["api_version","server_version","reference","cities"]  
     }
