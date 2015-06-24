@@ -33,7 +33,8 @@
                     "description":"Longitude of the parking lot.",
                     "type":"double"
                   }
-                }
+                },
+                "required":["lat","lng"]
               },
               "total":{
                 "description":"Total amount of parking space.",
@@ -94,7 +95,8 @@
                       }
                     ]
                   }
-                }
+                },
+                "required":["data","data_type"]
               },
               "region":{
                 "description":"City region of this parking lot.",
@@ -104,8 +106,10 @@
                 "description":"Address of the parking lot.",
                 "lot_type":"Type of the Parking lot."
               }
-            }
+            },
+            "required":["coords","total","free","state","id","name","long_forecast"]
           }
         } 
-      }
+      },
+      "required":["last_updated","last_downloaded","data_source","lots"]
     } 
