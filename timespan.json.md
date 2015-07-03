@@ -7,7 +7,7 @@
           "type":"string"
         },
         "data":{
-          "Forecast data.",
+          "description":"Forecast data.",
           "type":"dict",
           "properties":{
             "key":{
