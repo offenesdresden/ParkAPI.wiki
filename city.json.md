@@ -104,7 +104,11 @@
               },
               "address":{
                 "description":"Address of the parking lot.",
-                "lot_type":"Type of the Parking lot."
+                "type": "string"
+              },
+              "lot_type":{
+                "description":"Type of the Parking lot.",
+                "type": "string"
               }
             },
             "required":["coords","total","free","state","id","name","long_forecast"]
