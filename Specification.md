@@ -1,18 +1,18 @@
-##Requests
+## Requests
 
-###Base request
+### Base request
 Request to get meta data from the server:  
 `GET /`  
 The answer is a json document containing the meta data.  
 [[meta.json]]
 
-###City request
+### City request
 Request to get data about a specific city:  
 `GET /<city_id>/`  
 The answer is a json document containing the city data.  
 [[city.json]]
 
-###Timespan request
+### Timespan request
 Request to get data about a specific timespan:  
 `GET /<city_id>/<lot_id>/timespan?from=JJJJ-MM-TT&to=JJJJ-MM-TT`  
 The answer is a json document containing the timespan data.  
