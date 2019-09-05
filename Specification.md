@@ -22,10 +22,12 @@ Due to backwards compatibility version 1 uses a different format.
 #### Version 1
 
 Request: `GET /<city_id>/<lot_id>/timespan?from=yyyy-mm-ddThh:MM:ss&to=yyyy-mm-ddThh:MM:ss`, `from` and `to` must be in the UTC timezone.
+
 Answer: [[timespan.json]]
 
 #### Version 1.1
 
 Request: `GET /<city_id>/<lot_id>/timespan?from=yyyy-mm-ddThh:MM:ss&to=yyyy-mm-ddThh:MM:ss&version=1.1`, `from` and `to` must be in the UTC timezone.
+
 Answer: [[timespan1_1.json]]
 
